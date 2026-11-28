@@ -1,0 +1,2 @@
+// Copy Local.xcconfig.example to Local.xcconfig and fill in your project.
+#include? "Local.xcconfig"

@@ -8,6 +8,7 @@ This is the rebuild of a 2012 prototype, based on two US patents (US 9,792,818 p
 |---|---|
 | [docs/EXPLAINER-FOR-MANAGEMENT.md](docs/EXPLAINER-FOR-MANAGEMENT.md) | A manager or partner: what it is, how it works, status, risks |
 | [docs/SETUP-AND-TESTING.md](docs/SETUP-AND-TESTING.md) | Testing on iPhone/Android, live mode, console, releases |
+| [Native iPhone setup](apps/iphone/README.md) | Building the SwiftUI driver app in Xcode |
 | [docs/00-INDEX.md](docs/00-INDEX.md) | A developer: the full knowledge base |
 
 ## Status
@@ -18,6 +19,7 @@ Working prototype: driver app, officer mode, operator console, Postgres/PostGIS 
 
 ```
 apps/mobile        Expo (React Native, TypeScript): driver + officer, iOS / Android / basic web
+apps/iphone        Native SwiftUI driver app (Xcode, iOS 15+)
 apps/ops-console   Operator website (Vite, React, Leaflet)
 packages/shared    Fee engine, area matching, demo data (shared by everything)
 supabase/          migrations, seed, database tests
